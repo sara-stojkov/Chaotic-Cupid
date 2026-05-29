@@ -1,0 +1,6 @@
+@ChaosKupidon.Server_HostAddress = http://localhost:5261
+
+GET {{ChaosKupidon.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
