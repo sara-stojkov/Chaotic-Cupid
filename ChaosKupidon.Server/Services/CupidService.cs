@@ -15,7 +15,7 @@ public class CupidService
     private static readonly string[] LoveMessages =
     [
         "Radujem se našem susretu!",
-        "Zelim da se upoznamo.",
+        "Želim da se upoznamo.",
         "Nisam zainteresovan/a za upoznavanje."
     ];
 
@@ -23,8 +23,7 @@ public class CupidService
     {
         _hubContext = hubContext;
         // fires every 60s, starts after 60s
-        // for TESTING shorter interval
-        _timer = new Timer(SendLetters, null, TimeSpan.FromSeconds(20), TimeSpan.FromSeconds(20));
+        _timer = new Timer(SendLetters, null, TimeSpan.FromSeconds(60), TimeSpan.FromSeconds(60));
     }
 
     public (bool success, string error) RegisterPerson(Person person)
